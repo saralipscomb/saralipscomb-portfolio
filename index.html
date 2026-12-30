@@ -1,1 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sara Elizabeth Lipscomb, MSF | Commercial Banking Finance, Credit Risk &amp; Analytics</title>
+  <meta name="description" content="Portfolio of Sara Elizabeth Lipscomb, M.S. in Finance (UVA McIntire) & CFA Level II Candidate — Senior Financial Analyst at Capital One specializing in commercial loan forecasting, CECL stress testing, and Python/SQL analytics." />
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sara Elizabeth Lipscomb",
+    "honorificSuffix": "MSF",
+    "jobTitle": "Senior Financial Analyst, Commercial Banking Finance",
+    "email": "mailto:sara@saralipscomb.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "VA",
+      "addressCountry": "US"
+    },
+    "worksFor": {
+      "@type": "Corporation",
+      "name": "Capital One"
+    },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "University of Virginia, McIntire School of Commerce" },
+      { "@type": "CollegeOrUniversity", "name": "James Madison University" }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #fbfbfd;
+      --paper: #ffffff;
+      --navy: #0a2240;
+      --navy-mid: #16365f;
+      --copper: #b4652d;
+      --copper-tint: #fcf4ee;
+      --copper-line: #ebd0bc;
+      --slate-tint: #f2f5f9;
+      --ink: #111827;
+      --ink-sec: #374151;
+      --ink-muted: #6b7280;
+      --rule: #e2e8f0;
+      --serif: "Source Serif 4", "Georgia", "Cambria", serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.64;
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Institutional Top Ticker / Navigation */
+    header.nav-shell {
+      background: var(--paper);
+      border-top: 4px solid var(--navy);
+      border-bottom: 1px solid var(--rule);
+      position: sticky;
+      top: 0;
+      z-index: 45;
+    }
+
+    .nav-bar {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .id-lockup {
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+    }
+
+    .id-lockup strong {
+      font-family: var(--serif);
+      font-size: 1.12rem;
+      color: var(--navy);
+      letter-spacing: 0.01em;
+    }
+
+    .id-lockup span {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--copper);
+    }
+
+    nav.menu {
+      display: flex;
+      gap: 1.35rem;
+      align-items: center;
+      flex-wrap: wrap;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    nav.menu a {
+      color: var(--ink-sec);
+      text-decoration: none;
+    }
+
+    nav.menu a:hover { color: var(--navy); }
+
+    nav.menu a.contact-chip {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 0.34rem 0.8rem;
+      border-radius: 4px;
+      font-size: 0.8rem;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 2.75rem 1.5rem 4.5rem;
+    }
+
+    /* Executive Brief Header */
+    .brief-header {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      padding: 2.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .brief-top {
+      display: grid;
+      grid-template-columns: 1.7fr 1fr;
+      gap: 2.25rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .kicker {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--copper);
+      margin-bottom: 0.5rem;
+    }
+
+    .brief-top h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.1rem, 4vw, 2.8rem);
+      line-height: 1.15;
+      color: var(--navy);
+      margin-bottom: 0.85rem;
+    }
+
+    .brief-top p.lead {
+      color: var(--ink-sec);
+      font-size: 0.99rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .cred-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .cred-pill {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      background: var(--copper-tint);
+      color: var(--copper);
+      border: 1px solid var(--copper-line);
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.62rem 1.15rem;
+      font-size: 0.86rem;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid var(--rule);
+    }
+
+    .btn-navy {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+
+    .btn-ghost {
+      background: var(--slate-tint);
+      color: var(--navy);
+    }
+
+    .btn:hover { opacity: 0.9; }
+
+    /* Right Summary Desk Box */
+    .desk-box {
+      background: var(--slate-tint);
+      border-left: 3px solid var(--navy);
+      padding: 1.35rem 1.45rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 0.85rem;
+      font-size: 0.86rem;
+    }
+
+    .desk-row strong {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--ink-muted);
+      margin-bottom: 0.1rem;
+    }
+
+    .desk-row span {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    /* Quantitative Portfolio KPI Strip */
+    .kpi-ledger {
+      padding-top: 1.65rem;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+    }
+
+    .kpi-item {
+      border-right: 1px solid var(--rule);
+      padding-right: 1rem;
+    }
+
+    .kpi-item:last-child { border-right: none; padding-right: 0; }
+
+    .kpi-figure {
+      font-family: var(--serif);
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.15;
+      margin-bottom: 0.25rem;
+    }
+
+    .kpi-desc {
+      font-size: 0.81rem;
+      color: var(--ink-muted);
+      line-height: 1.4;
+    }
+
+    /* Section Headings */
+    section.module {
+      margin-bottom: 3.25rem;
+    }
+
+    .mod-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 2px solid var(--navy);
+      padding-bottom: 0.45rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .mod-header h2 {
+      font-family: var(--serif);
+      font-size: 1.45rem;
+      color: var(--navy);
+    }
+
+    .mod-header span {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--copper);
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    /* Tear-Sheet Project Cards */
+    .tearsheet-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.2rem;
+    }
+
+    .tearsheet {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-top: 3px solid var(--copper);
+      padding: 1.45rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .ts-cat {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--copper);
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+    }
+
+    .tearsheet h3 {
+      font-family: var(--serif);
+      font-size: 1.18rem;
+      color: var(--navy);
+      margin-bottom: 0.55rem;
+    }
+
+    .tearsheet p {
+      font-size: 0.89rem;
+      color: var(--ink-sec);
+      margin-bottom: 1rem;
+    }
+
+    .tool-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.38rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .tool-row span {
+      font-family: var(--mono);
+      font-size: 0.71rem;
+      padding: 0.16rem 0.48rem;
+      background: var(--slate-tint);
+      color: var(--navy-mid);
+      border: 1px solid var(--rule);
+    }
+
+    .ts-link {
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--navy);
+      text-decoration: none;
+      padding-top: 0.8rem;
+      border-top: 1px solid var(--rule);
+      display: block;
+    }
+
+    .ts-link:hover { color: var(--copper); }
+
+    /* Banking & Credit Experience Ledger */
+    .career-ledger {
+      display: grid;
+      gap: 1.1rem;
+    }
+
+    .role-sheet {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      padding: 1.5rem 1.75rem;
+    }
+
+    .role-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .role-bar h3 {
+      font-family: var(--serif);
+      font-size: 1.14rem;
+      color: var(--navy);
+    }
+
+    .role-tenure {
+      font-family: var(--mono);
+      font-size: 0.79rem;
+      font-weight: 700;
+      color: var(--copper);
+    }
+
+    .role-inst {
+      font-size: 0.89rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      margin-bottom: 0.8rem;
+    }
+
+    .role-sheet ul {
+      padding-left: 1.15rem;
+      font-size: 0.9rem;
+      color: var(--ink-sec);
+      display: grid;
+      gap: 0.4rem;
+    }
+
+    /* Two-Column Education & Capabilities */
+    .grid-two {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+    }
+
+    .box-panel {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      padding: 1.5rem;
+    }
+
+    .box-panel h3 {
+      font-family: var(--serif);
+      font-size: 1.14rem;
+      color: var(--navy);
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 0.5rem;
+      margin-bottom: 0.95rem;
+    }
+
+    .edu-item {
+      margin-bottom: 1.05rem;
+    }
+
+    .edu-item:last-child { margin-bottom: 0; }
+
+    .edu-item strong {
+      display: block;
+      font-size: 0.96rem;
+      color: var(--navy);
+    }
+
+    .edu-item .sub {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--copper);
+      margin: 0.12rem 0 0.3rem;
+    }
+
+    .edu-item p {
+      font-size: 0.86rem;
+      color: var(--ink-sec);
+    }
+
+    .matrix-list {
+      display: grid;
+      gap: 0.68rem;
+      font-size: 0.87rem;
+      color: var(--ink-sec);
+    }
+
+    .matrix-list strong {
+      color: var(--navy);
+      display: inline-block;
+      min-width: 135px;
+    }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.83rem;
+      color: var(--ink-muted);
+    }
+
+    footer a {
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    @media (max-width: 920px) {
+      .brief-top, .tearsheet-grid, .grid-two { grid-template-columns: 1fr; }
+      .kpi-ledger { grid-template-columns: 1fr 1fr; }
+      .kpi-item { border-right: none; padding-right: 0; }
+    }
+
+    @media (max-width: 560px) {
+      .kpi-ledger { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="nav-shell">
+    <div class="nav-bar">
+      <div class="id-lockup">
+        <strong>SARA ELIZABETH LIPSCOMB, MSF</strong>
+        <span>Corporate Finance &bull; Credit Risk &bull; Analytics</span>
+      </div>
+      <nav class="menu">
+        <a href="#models">Quantitative Models</a>
+        <a href="#experience">Banking Track</a>
+        <a href="#education">UVA &amp; JMU</a>
+        <a href="#skills">Risk &amp; Tools</a>
+        <a class="contact-chip" href="mailto:sara@saralipscomb.com">sara@saralipscomb.com</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <!-- Executive Brief Header -->
+    <section class="brief-header">
+      <div class="brief-top">
+        <div>
+          <div class="kicker">Virginia &amp; Mid-Atlantic &bull; Commercial Banking &amp; Portfolio Risk</div>
+          <h1>Sara Elizabeth Lipscomb</h1>
+          <p class="lead">
+            Finance professional with 10+ years of progressive experience spanning commercial banking finance, middle-market and agricultural credit underwriting, ASC 326 (CECL) loss modeling, and automated Python/SQL reporting at Capital One, Truist Financial, and Farm Credit of the Virginias.
+          </p>
+          <div class="cred-pills">
+            <span class="cred-pill">M.S. in Finance &bull; UVA McIntire (2025)</span>
+            <span class="cred-pill">CFA Level II Candidate</span>
+            <span class="cred-pill">Microsoft Power BI Data Analyst (PL-300)</span>
+            <span class="cred-pill">Bloomberg Market Concepts</span>
+          </div>
+          <div class="btn-group">
+            <a id="gh-top-btn" class="btn btn-navy" href="https://github.com/slipscomb-fin" target="_blank" rel="noopener">
+              github.com/slipscomb-fin &nearr;
+            </a>
+            <a class="btn btn-ghost" href="mailto:sara@saralipscomb.com">
+              sara@saralipscomb.com
+            </a>
+            <a class="btn btn-ghost" href="#experience">
+              10-Yr Banking Record
+            </a>
+          </div>
+        </div>
+
+        <aside class="desk-box">
+          <div class="desk-row">
+            <strong>Current Desk</strong>
+            <span>Senior Financial Analyst, Commercial Banking Finance &mdash; Capital One</span>
+          </div>
+          <div class="desk-row">
+            <strong>Sector Specializations</strong>
+            <span>Middle-Market C&amp;I, Commercial Real Estate (CRE) &amp; Agribusiness Credit</span>
+          </div>
+          <div class="desk-row">
+            <strong>Quantitative Stack</strong>
+            <span>Python, SQL, Excel/VBA, Tableau, Power BI, Bloomberg, FactSet, Capital IQ</span>
+          </div>
+          <div class="desk-row">
+            <strong>Regional Corridor</strong>
+            <span>Shenandoah Valley &bull; Charlottesville &bull; Richmond &bull; McLean / DC</span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="kpi-ledger">
+        <div class="kpi-item">
+          <div class="kpi-figure">$4.2B</div>
+          <div class="kpi-desc">Commercial loan portfolio forecasted across 1,800+ borrower relationships at Capital One</div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-figure">6d &rarr; 2d</div>
+          <div class="kpi-desc">Monthly finance close cycle compression via Python/SQL automation (~220 hrs/qtr saved)</div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-figure">$405M+</div>
+          <div class="kpi-desc">Commercial &amp; agricultural credit underwritten across Truist ($310M) &amp; Farm Credit ($95M)</div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-figure">&plusmn;3.0%</div>
+          <div class="kpi-desc">Four-quarter CECL &amp; credit-loss forecast accuracy across CRE, agribusiness &amp; middle market</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quantitative Finance Repositories -->
+    <section id="models" class="module">
+      <div class="mod-header">
+        <h2>Open-Source Quantitative Finance &amp; Risk Models</h2>
+        <span>GITHUB.COM/SLIPSCOMB-FIN</span>
+      </div>
+
+      <div class="tearsheet-grid">
+        <article class="tearsheet">
+          <div>
+            <div class="ts-cat">CECL &bull; PD/LGD Stress Testing</div>
+            <h3>CreditStress VA</h3>
+            <p>
+              Vasicek single-factor PD/LGD and ASC 326 lifetime CECL stress-testing engine for a 25-firm regional commercial loan tape, pulling live Federal Reserve FRED indicators across Baseline, +225 bps Rate-Shock, and Stagflation scenarios.
+            </p>
+            <div class="tool-row">
+              <span>Python</span>
+              <span>Pandas / SciPy</span>
+              <span>SQLite</span>
+              <span>FRED Data</span>
+            </div>
+          </div>
+          <a class="ts-link" data-repo="creditstress-va" href="https://github.com/slipscomb-fin/creditstress-va" target="_blank" rel="noopener">
+            slipscomb-fin/creditstress-va &rarr;
+          </a>
+        </article>
+
+        <article class="tearsheet">
+          <div>
+            <div class="ts-cat">Asset Allocation &bull; Tax-Lot Optimization</div>
+            <h3>Valley Portfolio Optimizer</h3>
+            <p>
+              Multi-asset Mean-Variance (turnover-penalized Max Sharpe) and Equal-Risk-Contribution (Risk Parity) optimizer with automated tax-loss-harvesting and short-/long-term capital-gains lot sequencing vs. 60/40 baselines.
+            </p>
+            <div class="tool-row">
+              <span>NumPy / SciPy</span>
+              <span>Risk Parity</span>
+              <span>Tax-Lot Harvest</span>
+              <span>Pytest</span>
+            </div>
+          </div>
+          <a class="ts-link" data-repo="valley-portfolio-optimizer" href="https://github.com/slipscomb-fin/valley-portfolio-optimizer" target="_blank" rel="noopener">
+            slipscomb-fin/valley-portfolio-optimizer &rarr;
+          </a>
+        </article>
+
+        <article class="tearsheet">
+          <div>
+            <div class="ts-cat">Agricultural Credit &bull; SQL Surveillance</div>
+            <h3>AgCredit Covenant Monitor</h3>
+            <p>
+              Relational SQL and Python farm-loan portfolio monitor modeling Class III milk, broiler, and corn/soybean price shocks, flagging DSCR &lt; 1.20x and LTV &gt; 75% covenant exceptions, and netting USDA/FSA 90% guarantees.
+            </p>
+            <div class="tool-row">
+              <span>SQL (CTEs)</span>
+              <span>Python</span>
+              <span>DSCR / LTV</span>
+              <span>USDA / FSA</span>
+            </div>
+          </div>
+          <a class="ts-link" data-repo="agcredit-covenant-monitor" href="https://github.com/slipscomb-fin/agcredit-covenant-monitor" target="_blank" rel="noopener">
+            slipscomb-fin/agcredit-covenant-monitor &rarr;
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section id="experience" class="module">
+      <div class="mod-header">
+        <h2>Commercial Banking &amp; Credit Risk Experience</h2>
+        <span>2014 &ndash; PRESENT</span>
+      </div>
+
+      <div class="career-ledger">
+        <div class="role-sheet">
+          <div class="role-bar">
+            <h3>Senior Financial Analyst, Commercial Banking Finance</h3>
+            <span class="role-tenure">Jun 2025 &ndash; Present</span>
+          </div>
+          <div class="role-inst">Capital One &bull; Richmond / McLean, VA</div>
+          <ul>
+            <li>Own monthly financial forecasting, variance attribution, and capital-allocation reporting for a $4.2B commercial loan portfolio spanning 1,800+ borrower relationships.</li>
+            <li>Engineered an automated Python/SQL forecasting and close-reporting pipeline that compressed the monthly close cycle from 6 days to 2 days and saved ~220 analyst-hours per quarter.</li>
+            <li>Develop CECL and macroeconomic stress-testing models across commercial real estate, agribusiness, and middle-market segments—maintaining forecast accuracy within &plusmn;3% across four consecutive quarters.</li>
+            <li>Partner with Credit Risk and Treasury on risk-weighted asset (RWA), liquidity, and capital-allocation scenarios; author Tableau and Power BI executive dashboards adopted by 35+ finance and risk stakeholders.</li>
+          </ul>
+        </div>
+
+        <div class="role-sheet">
+          <div class="role-bar">
+            <h3>M.S. in Finance Candidate &amp; Graduate Teaching Assistant</h3>
+            <span class="role-tenure">Aug 2023 &ndash; May 2025</span>
+          </div>
+          <div class="role-inst">University of Virginia, McIntire School of Commerce &bull; Charlottesville, VA</div>
+          <ul>
+            <li>Completed graduate quantitative training in corporate valuation, fixed income, derivatives, credit-risk econometrics, and Python for finance (3.89 GPA, Merit Scholarship).</li>
+            <li>Served as Graduate Teaching Assistant for Corporate Finance and Financial Modeling, coaching 60+ students on DCF valuation, trading/transaction comps, and LBO modeling fundamentals.</li>
+          </ul>
+        </div>
+
+        <div class="role-sheet">
+          <div class="role-bar">
+            <h3>Senior Credit Analyst / Portfolio Analyst</h3>
+            <span class="role-tenure">2019 &ndash; 2023</span>
+          </div>
+          <div class="role-inst">Truist Financial &bull; Richmond, VA</div>
+          <ul>
+            <li>Underwrote 60+ commercial credit requests totaling $310M across agribusiness, manufacturing, and commercial real estate—authoring credit memos, covenant structures, and borrower risk ratings.</li>
+            <li>Built DCF, global cash-flow, and collateral stress models that surfaced early credit deterioration and supported $18M in proactive risk mitigation.</li>
+            <li>Automated portfolio-surveillance and covenant-exception reporting across 400+ relationships using SQL, Excel/VBA, and Tableau, cutting manual preparation time by 45%.</li>
+          </ul>
+        </div>
+
+        <div class="role-sheet">
+          <div class="role-bar">
+            <h3>Credit &amp; Financial Analyst</h3>
+            <span class="role-tenure">2015 &ndash; 2019</span>
+          </div>
+          <div class="role-inst">Farm Credit of the Virginias &bull; Harrisonburg / Staunton, VA</div>
+          <ul>
+            <li>Analyzed and underwrote 120+ agricultural loans totaling $95M across dairy, poultry, row-crop, and forestry operations, modeling multi-year commodity cycles, collateral coverage, and USDA/FSA loan guarantees.</li>
+            <li>Built the internal AgCredit SQL/Excel/Power BI monitoring suite, trimming manual delinquency and commodity-sensitivity reporting time by 45%.</li>
+          </ul>
+        </div>
+
+        <div class="role-sheet">
+          <div class="role-bar">
+            <h3>Wealth Management Intern</h3>
+            <span class="role-tenure">Jun 2014 &ndash; Aug 2014</span>
+          </div>
+          <div class="role-inst">Wells Fargo Advisors &bull; Harrisonburg, VA</div>
+          <ul>
+            <li>Supported client portfolio reviews and retirement cash-flow projections for 40+ households and built an Excel/VBA asset-allocation rebalancing workbook.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Technical Matrix -->
+    <section id="education" class="module">
+      <div class="grid-two">
+        <div class="box-panel">
+          <h3>Academic Credentials</h3>
+          <div class="edu-item">
+            <strong>Master of Science in Finance (MSF)</strong>
+            <div class="sub">University of Virginia, McIntire School of Commerce &bull; May 2025</div>
+            <p>GPA: 3.89 / 4.00 &bull; Merit Scholarship. Coursework: Corporate Valuation, Fixed Income &amp; Derivatives, Credit Risk, Econometrics, Python for Finance, M&amp;A and Capital Markets.</p>
+          </div>
+          <div class="edu-item">
+            <strong>Bachelor of Business Administration in Finance</strong>
+            <div class="sub">James Madison University, College of Business &bull; May 2015</div>
+            <p>GPA: 3.78 / 4.00 &bull; Minor in Economics &bull; Beta Gamma Sigma &bull; Dean&rsquo;s List &bull; Vice President, Finance Club &amp; Student-Managed Investment Fund Analyst.</p>
+          </div>
+        </div>
+
+        <div id="skills" class="box-panel">
+          <h3>Technical, Risk &amp; Certification Matrix</h3>
+          <div class="matrix-list">
+            <div><strong>Credit &amp; Valuation:</strong> ASC 326 (CECL), PD/LGD &amp; RWA Modeling, DCF, Comps, LBO, Global Cash-Flow &amp; Covenant Structuring</div>
+            <div><strong>Analytics &amp; Code:</strong> Python (pandas, NumPy, SciPy), SQL, Excel / VBA, Tableau, Microsoft Power BI</div>
+            <div><strong>Market Terminals:</strong> Bloomberg Terminal, FactSet, S&amp;P Capital IQ, Federal Reserve FRED</div>
+            <div><strong>Certifications:</strong> CFA Level II Candidate &bull; Microsoft PL-300 Power BI Data Analyst (2024) &bull; Bloomberg Market Concepts (BMC)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; <span id="yr"></span> Sara Elizabeth Lipscomb, MSF &bull; Virginia</span>
+      <span><a id="gh-foot-btn" href="https://github.com/slipscomb-fin" target="_blank" rel="noopener">github.com/slipscomb-fin</a> &bull; <a href="mailto:sara@saralipscomb.com">sara@saralipscomb.com</a></span>
+    </footer>
+  </main>
+
+  <script>
+    // Update if you register a handle other than "slipscomb-fin"
+    const GITHUB_HANDLE = "saralipscomb";
+
+    document.getElementById("yr").textContent = new Date().getFullYear();
+    const topBtn = document.getElementById("gh-top-btn");
+    const footBtn = document.getElementById("gh-foot-btn");
+    if (topBtn) {
+      topBtn.href = `https://github.com/${GITHUB_HANDLE}`;
+      topBtn.innerHTML = `github.com/${GITHUB_HANDLE} &nearr;`;
+    }
+    if (footBtn) {
+      footBtn.href = `https://github.com/${GITHUB_HANDLE}`;
+      footBtn.textContent = `github.com/${GITHUB_HANDLE}`;
+    }
+    document.querySelectorAll("[data-repo]").forEach((el) => {
+      const repo = el.getAttribute("data-repo");
+      el.href = `https://github.com/${GITHUB_HANDLE}/${repo}`;
+      el.innerHTML = `${GITHUB_HANDLE}/${repo} &rarr;`;
+    });
+  </script>
+</body>
+</html>
